@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rozwiązanie ćwiczenia 7</title>
+    <link rel="stylesheet" href="../../src/app.css" />
+  </head>
+  <body class="bg-paper p-6 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div class="max-w-sm">
+      <label
+        for="sub-email"
+        class="block text-sm font-medium text-slate-700"
+      >
+        Email address
+      </label>
+      <input
+        id="sub-email"
+        type="email"
+        required
+        placeholder="you@domain.com"
+        class="peer mt-1.5 block w-full rounded-lg border
+               border-slate-300 bg-white px-3.5 py-2 text-sm
+               text-slate-900 focus:border-blue-600
+               focus:outline-hidden
+               user-invalid:border-red-500"
+      />
+      <p
+        class="mt-1.5 hidden text-xs text-red-600
+               peer-user-invalid:block"
+      >
+        That does not look like a valid email address.
+      </p>
+    </div>
+  </body>
+</html>

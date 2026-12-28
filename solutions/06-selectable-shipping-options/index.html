@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rozwiązanie ćwiczenia 6</title>
+    <link rel="stylesheet" href="../../src/app.css" />
+  </head>
+  <body class="bg-paper p-6 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <fieldset class="max-w-md space-y-3">
+      <legend class="mb-2 text-sm font-semibold text-slate-900">
+        Shipping speed
+      </legend>
+    
+      <label
+        class="flex cursor-pointer items-center justify-between
+               rounded-xl border border-slate-200 bg-white p-4
+               has-[:checked]:border-blue-600
+               has-[:checked]:bg-blue-50/60"
+      >
+        <span class="flex items-center gap-3">
+          <input
+            type="radio"
+            name="shipping"
+            value="standard"
+            checked
+            class="size-4 accent-blue-600"
+          />
+          <span>
+            <span class="block text-sm font-medium text-slate-900">
+              Standard (3 to 5 days)
+            </span>
+          </span>
+        </span>
+        <span class="text-sm font-semibold text-slate-900 tabular-nums">
+          $0
+        </span>
+      </label>
+    
+      <label
+        class="flex cursor-pointer items-center justify-between
+               rounded-xl border border-slate-200 bg-white p-4
+               has-[:checked]:border-blue-600
+               has-[:checked]:bg-blue-50/60"
+      >
+        <span class="flex items-center gap-3">
+          <input
+            type="radio"
+            name="shipping"
+            value="express"
+            class="size-4 accent-blue-600"
+          />
+          <span>
+            <span class="block text-sm font-medium text-slate-900">
+              Express (next day)
+            </span>
+          </span>
+        </span>
+        <span class="text-sm font-semibold text-slate-900 tabular-nums">
+          $12
+        </span>
+      </label>
+    </fieldset>
+  </body>
+</html>

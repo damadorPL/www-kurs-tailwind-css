@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@plugin "@tailwindcss/typography";
+
+:root {
+  --surface: #faf9f6;
+  --ink: #0f172a;
+}
+
+.dark {
+  --surface: #0b1120;
+  --ink: #f8fafc;
+}
+
+@theme {
+  --color-brand: #2563eb;
+  --color-brand-dark: #1d4ed8;
+  --color-paper: #faf9f6;
+  --font-display: "Instrument Serif", Georgia, serif;
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+}
+
+@utility content-auto {
+  content-visibility: auto;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+}

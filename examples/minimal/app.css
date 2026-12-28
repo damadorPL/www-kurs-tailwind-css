@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #2563eb;
+  --color-paper: #faf9f6;
+  --font-display: "Instrument Serif", Georgia, serif;
+}

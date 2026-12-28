@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test funkcji Tailwind CSS v4</title>
+  </head>
+  <body class="bg-surface text-ink bg-linear-to-r from-blue-500 to-cyan-500">
+    <div class="@container">
+      <div class="grid grid-cols-1 @sm:grid-cols-2 grid-rows-subgrid ring-3 rounded-xs shadow-xs outline-hidden bg-red-500! content-auto md:content-auto">
+        <label class="group has-[:checked]:border-blue-600">
+          <input type="checkbox" class="peer" />
+          <span class="group-hover:translate-x-1 peer-checked:font-semibold peer-invalid:block">Opcja</span>
+        </label>
+        <div class="transition-all starting:opacity-0 starting:translate-y-2 motion-reduce:transition-none">
+          Wejście
+        </div>
+        <article class="prose prose-slate dark:prose-invert">
+          <h2>Tekst artykułowy</h2>
+          <p>Akapit testowy z wtyczką typography.</p>
+        </article>
+      </div>
+    </div>
+  </body>
+</html>
