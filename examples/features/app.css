@@ -1,6 +1,6 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @custom-variant dark (&:where(.dark, .dark *));
-@plugin "@tailwindcss/typography";
+@plugin '@tailwindcss/typography';
 
 :root {
   --surface: #faf9f6;
@@ -16,7 +16,7 @@
   --color-brand: #2563eb;
   --color-brand-dark: #1d4ed8;
   --color-paper: #faf9f6;
-  --font-display: "Instrument Serif", Georgia, serif;
+  --font-display: 'Instrument Serif', Georgia, serif;
 }
 
 @theme inline {

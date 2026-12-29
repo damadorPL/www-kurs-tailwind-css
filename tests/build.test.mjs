@@ -7,7 +7,14 @@ import { execFileSync } from 'node:child_process';
 import { twMerge } from 'tailwind-merge';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const CLI_BIN = path.join(ROOT, 'node_modules', '@tailwindcss', 'cli', 'dist', 'index.mjs');
+const CLI_BIN = path.join(
+  ROOT,
+  'node_modules',
+  '@tailwindcss',
+  'cli',
+  'dist',
+  'index.mjs',
+);
 
 function compileTailwind(inputCss, outputCss, cwd = ROOT, minify = true) {
   const args = [CLI_BIN, '-i', inputCss, '-o', outputCss];
@@ -28,7 +35,10 @@ test('minimal example compiles with @theme tokens', () => {
   assert.match(res.css, /--font-display:/);
   assert.match(res.css, /\.bg-brand\b/);
   assert.match(res.css, /\.font-display\b/);
-  assert.ok(res.gzipBytes < 6000, `Expected compact CSS, got ${res.gzipBytes}B gzip`);
+  assert.ok(
+    res.gzipBytes < 6000,
+    `Expected compact CSS, got ${res.gzipBytes}B gzip`,
+  );
 });
 
 test('all Tailwind CSS v4.3.5 features compile cleanly', () => {
@@ -53,7 +63,10 @@ test('landing and pricing page builds compact production CSS', () => {
   assert.match(res.css, /--color-brand:\s*#2563eb/);
   assert.match(res.css, /\.dark\b/);
   assert.match(res.css, /tabular-nums/);
-  assert.ok(res.gzipBytes < 10000, `Expected <10KB gzipped, got ${res.gzipBytes}B`);
+  assert.ok(
+    res.gzipBytes < 10000,
+    `Expected <10KB gzipped, got ${res.gzipBytes}B`,
+  );
 });
 
 test('tailwind-merge 3.7.3 resolves Tailwind v4 utility conflicts', () => {

@@ -4,17 +4,17 @@ To repozytorium zawiera gotowe przykłady kodu, projekt strony produktowej z roz
 
 ## Zweryfikowane wersje (grudzień 2026)
 
-| Narzędzie | Wersja |
-| --- | --- |
-| `tailwindcss` | `4.3.5` |
-| `@tailwindcss/vite` | `4.3.5` |
-| `@tailwindcss/cli` | `4.3.5` |
-| `@tailwindcss/postcss` | `4.3.5` |
-| `@tailwindcss/typography` | `0.5.20` |
-| `vite` | `8.4.6` |
-| `tailwind-merge` | `3.7.3` |
+| Narzędzie                                  | Wersja             |
+| ------------------------------------------ | ------------------ |
+| `tailwindcss`                              | `4.3.5`            |
+| `@tailwindcss/vite`                        | `4.3.5`            |
+| `@tailwindcss/cli`                         | `4.3.5`            |
+| `@tailwindcss/postcss`                     | `4.3.5`            |
+| `@tailwindcss/typography`                  | `0.5.20`           |
+| `vite`                                     | `8.4.6`            |
+| `tailwind-merge`                           | `3.7.3`            |
 | `prettier` / `prettier-plugin-tailwindcss` | `3.10.3` / `0.8.1` |
-| Node.js | `26 LTS` |
+| Node.js                                    | `26 LTS`           |
 
 ## Struktura katalogów
 

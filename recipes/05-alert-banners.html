@@ -6,48 +6,46 @@
     <title>Wzorzec 5 - Tailwind CSS v4</title>
     <link rel="stylesheet" href="../src/app.css" />
   </head>
-  <body class="bg-paper p-6 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+  <body
+    class="bg-paper p-6 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100"
+  >
     <div class="max-w-xl space-y-3">
       <div
         role="status"
-        class="flex items-start justify-between gap-4 rounded-xl
-               border border-blue-200 bg-blue-50 p-4 text-sm
-               text-blue-900"
+        class="flex items-start justify-between gap-4 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm text-blue-900"
       >
         <div>
-          <p class="font-semibold">Update available</p>
+          <p class="font-semibold">Dostępna aktualizacja</p>
           <p class="mt-0.5 text-blue-800">
-            Tailwind CSS 4.3.5 is ready with faster rebuilds.
+            Tailwind CSS 4.3.5 jest gotowy do użycia i przyspiesza ponowną
+            kompilację.
           </p>
         </div>
         <a
           href="/changelog"
-          class="shrink-0 font-semibold underline
-                 underline-offset-2"
+          class="shrink-0 font-semibold underline underline-offset-2"
         >
-          View
+          Zobacz
         </a>
       </div>
-    
+
       <div
         role="status"
-        class="rounded-xl border border-amber-300 bg-amber-50 p-4
-               text-sm text-amber-900"
+        class="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900"
       >
-        <p class="font-semibold">Trial ends in 3 days</p>
+        <p class="font-semibold">Okres próbny kończy się za 3 dni</p>
         <p class="mt-0.5 text-amber-800">
-          Add a billing method to keep your scheduled deploys live.
+          Dodaj metodę płatności, aby utrzymać zaplanowane wdrożenia.
         </p>
       </div>
-    
+
       <div
         role="alert"
-        class="rounded-xl border border-red-300 bg-red-50 p-4
-               text-sm text-red-900"
+        class="rounded-xl border border-red-300 bg-red-50 p-4 text-sm text-red-900"
       >
-        <p class="font-semibold">Deploy failed</p>
+        <p class="font-semibold">Wdrożenie nie powiodło się</p>
         <p class="mt-0.5 text-red-800">
-          Missing API_KEY environment variable in production.
+          Brakuje zmiennej środowiskowej API_KEY w konfiguracji produkcyjnej.
         </p>
       </div>
     </div>

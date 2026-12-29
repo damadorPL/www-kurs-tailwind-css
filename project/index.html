@@ -6,18 +6,37 @@
     <title>Czytelnia Dev - praktyczne poradniki</title>
     <link rel="stylesheet" href="../src/app.css" />
   </head>
-  <body class="bg-paper text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
-    <header class="sticky top-0 z-30 border-b border-slate-200/80 bg-paper/85 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/85">
-      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="/" class="flex items-center gap-2 font-mono text-base font-bold tracking-tight text-slate-900 dark:text-white">
+  <body
+    class="bg-paper text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100"
+  >
+    <header
+      class="sticky top-0 z-30 border-b border-slate-200/80 bg-paper/85 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/85"
+    >
+      <div
+        class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4"
+      >
+        <a
+          href="/"
+          class="flex items-center gap-2 font-mono text-base font-bold tracking-tight text-slate-900 dark:text-white"
+        >
           <span class="size-2.5 rounded-full bg-brand"></span>
           Czytelnia Dev
         </a>
 
-        <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex dark:text-slate-300">
-          <a href="#features" class="hover:text-slate-900 dark:hover:text-white">Funkcje</a>
-          <a href="#pricing" class="hover:text-slate-900 dark:hover:text-white">Cennik</a>
-          <a href="#newsletter" class="hover:text-slate-900 dark:hover:text-white">Newsletter</a>
+        <nav
+          class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex dark:text-slate-300"
+        >
+          <a href="#features" class="hover:text-slate-900 dark:hover:text-white"
+            >Funkcje</a
+          >
+          <a href="#pricing" class="hover:text-slate-900 dark:hover:text-white"
+            >Cennik</a
+          >
+          <a
+            href="#newsletter"
+            class="hover:text-slate-900 dark:hover:text-white"
+            >Newsletter</a
+          >
         </nav>
 
         <div class="flex items-center gap-3">
@@ -41,19 +60,29 @@
 
     <main>
       <section class="mx-auto max-w-4xl px-6 pt-20 pb-16 text-center md:pt-28">
-        <p class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-xs font-semibold text-blue-700 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300">
+        <p
+          class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-xs font-semibold text-blue-700 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300"
+        >
           Zaktualizowano pod kątem Tailwind CSS v4.3
         </p>
 
-        <h1 class="mt-6 text-4xl/tight font-bold tracking-tight text-balance text-slate-900 sm:text-5xl/tight md:text-6xl/tight dark:text-white">
+        <h1
+          class="mt-6 text-4xl/tight font-bold tracking-tight text-balance text-slate-900 sm:text-5xl/tight md:text-6xl/tight dark:text-white"
+        >
           Praktyczne poradniki dla programistów na jeden weekend
         </h1>
 
-        <p class="mx-auto mt-6 max-w-2xl text-lg/relaxed text-pretty text-slate-600 dark:text-slate-300">
-          Pomiń tysiącstronicowe podręczniki. Każdy poradnik zaczyna się od zera, zawiera sprawdzony kod i jest dostępny w formacie HTML, PDF i EPUB.
+        <p
+          class="mx-auto mt-6 max-w-2xl text-lg/relaxed text-pretty text-slate-600 dark:text-slate-300"
+        >
+          Pomiń tysiącstronicowe podręczniki. Każdy poradnik zaczyna się od
+          zera, zawiera sprawdzony kod i jest dostępny w formacie HTML, PDF i
+          EPUB.
         </p>
 
-        <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <div
+          class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row"
+        >
           <a
             href="#pricing"
             class="w-full rounded-lg bg-brand px-6 py-3 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-brand-dark sm:w-auto"
@@ -72,31 +101,52 @@
       <section id="features" class="mx-auto max-w-6xl px-6 py-16">
         <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
           <div class="@container">
-            <article class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900">
-              <span class="font-mono text-xs font-semibold text-brand uppercase">01 / Formaty</span>
-              <h2 class="text-lg font-semibold text-slate-900 dark:text-white">A4, PDF i EPUB</h2>
+            <article
+              class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900"
+            >
+              <span class="font-mono text-xs font-semibold text-brand uppercase"
+                >01 / Formaty</span
+              >
+              <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
+                A4, PDF i EPUB
+              </h2>
               <p class="text-sm/relaxed text-slate-600 dark:text-slate-300">
-                Czytaj na czytniku e-booków, tablecie albo wydrukuj przejrzyste strony w formacie A4.
+                Czytaj na czytniku e-booków, tablecie albo wydrukuj przejrzyste
+                strony w formacie A4.
               </p>
             </article>
           </div>
 
           <div class="@container">
-            <article class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900">
-              <span class="font-mono text-xs font-semibold text-brand uppercase">02 / Zweryfikowane</span>
-              <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Przykłady gotowe do uruchomienia</h2>
+            <article
+              class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900"
+            >
+              <span class="font-mono text-xs font-semibold text-brand uppercase"
+                >02 / Zweryfikowane</span
+              >
+              <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
+                Przykłady gotowe do uruchomienia
+              </h2>
               <p class="text-sm/relaxed text-slate-600 dark:text-slate-300">
-                Każdy fragment kodu, polecenie terminala i wynik są testowane z najnowszymi wersjami narzędzi.
+                Każdy fragment kodu, polecenie terminala i wynik są testowane z
+                najnowszymi wersjami narzędzi.
               </p>
             </article>
           </div>
 
           <div class="@container">
-            <article class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900">
-              <span class="font-mono text-xs font-semibold text-brand uppercase">03 / Od podstaw</span>
-              <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Jedno pojęcie naraz</h2>
+            <article
+              class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900"
+            >
+              <span class="font-mono text-xs font-semibold text-brand uppercase"
+                >03 / Od podstaw</span
+              >
+              <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
+                Jedno pojęcie naraz
+              </h2>
               <p class="text-sm/relaxed text-slate-600 dark:text-slate-300">
-                Rozdziały idą w logicznej kolejności, więc nowe pojęcia pojawiają się dopiero wtedy, gdy masz już fundamenty.
+                Rozdziały idą w logicznej kolejności, więc nowe pojęcia
+                pojawiają się dopiero wtedy, gdy masz już fundamenty.
               </p>
             </article>
           </div>
@@ -105,16 +155,35 @@
 
       <section id="pricing" class="mx-auto max-w-4xl px-6 py-16">
         <div class="text-center">
-          <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Prosty cennik</h2>
-          <p class="mt-2 text-slate-600 dark:text-slate-300">Zacznij za darmo i wykup warsztaty tylko wtedy, gdy ich potrzebujesz.</p>
+          <h2
+            class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white"
+          >
+            Prosty cennik
+          </h2>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">
+            Zacznij za darmo i wykup warsztaty tylko wtedy, gdy ich
+            potrzebujesz.
+          </p>
         </div>
 
         <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-          <div class="flex flex-col rounded-2xl border border-slate-200 bg-white p-8 dark:border-slate-800 dark:bg-slate-900">
-            <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Darmowa biblioteka</h3>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Wszystkie poradniki programistyczne w PDF i EPUB.</p>
-            <p class="mt-6 text-4xl font-bold tracking-tight text-slate-900 tabular-nums dark:text-white">0 zł</p>
-            <ul class="mt-6 flex-1 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+          <div
+            class="flex flex-col rounded-2xl border border-slate-200 bg-white p-8 dark:border-slate-800 dark:bg-slate-900"
+          >
+            <h3 class="text-lg font-semibold text-slate-900 dark:text-white">
+              Darmowa biblioteka
+            </h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+              Wszystkie poradniki programistyczne w PDF i EPUB.
+            </p>
+            <p
+              class="mt-6 text-4xl font-bold tracking-tight text-slate-900 tabular-nums dark:text-white"
+            >
+              0 zł
+            </p>
+            <ul
+              class="mt-6 flex-1 space-y-2.5 text-sm text-slate-600 dark:text-slate-300"
+            >
               <li>Wszystkie kursy od podstaw</li>
               <li>Pobieranie plików PDF i EPUB</li>
               <li>Aktualizacje po nowych wydaniach</li>
@@ -127,16 +196,30 @@
             </a>
           </div>
 
-          <div class="flex flex-col rounded-2xl border-2 border-brand bg-white p-8 shadow-md dark:bg-slate-900">
+          <div
+            class="flex flex-col rounded-2xl border-2 border-brand bg-white p-8 shadow-md dark:bg-slate-900"
+          >
             <div class="flex items-center justify-between">
-              <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Warsztaty Pro</h3>
-              <span class="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-brand dark:bg-blue-950">
+              <h3 class="text-lg font-semibold text-slate-900 dark:text-white">
+                Warsztaty Pro
+              </h3>
+              <span
+                class="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-brand dark:bg-blue-950"
+              >
                 Popularne
               </span>
             </div>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Praktyczne projekty, nagrania i recenzje kodu.</p>
-            <p class="mt-6 text-4xl font-bold tracking-tight text-slate-900 tabular-nums dark:text-white">399 zł</p>
-            <ul class="mt-6 flex-1 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+              Praktyczne projekty, nagrania i recenzje kodu.
+            </p>
+            <p
+              class="mt-6 text-4xl font-bold tracking-tight text-slate-900 tabular-nums dark:text-white"
+            >
+              399 zł
+            </p>
+            <ul
+              class="mt-6 flex-1 space-y-2.5 text-sm text-slate-600 dark:text-slate-300"
+            >
               <li>Wszystko z darmowej biblioteki</li>
               <li>Pełne repozytoria projektów</li>
               <li>Pytania, odpowiedzi i przegląd kodu</li>
@@ -152,9 +235,17 @@
       </section>
 
       <section id="newsletter" class="mx-auto max-w-3xl px-6 py-16">
-        <div class="rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-2xs dark:border-slate-800 dark:bg-slate-900">
-          <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Nowe poradniki na e-mail</h2>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Jedna praktyczna wiadomość w tygodniu. Wypisanie jednym kliknięciem.</p>
+        <div
+          class="rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-2xs dark:border-slate-800 dark:bg-slate-900"
+        >
+          <h2
+            class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
+          >
+            Nowe poradniki na e-mail
+          </h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+            Jedna praktyczna wiadomość w tygodniu. Wypisanie jednym kliknięciem.
+          </p>
           <form class="mx-auto mt-6 flex max-w-md flex-col gap-3 sm:flex-row">
             <label for="newsletter-email" class="sr-only">Adres e-mail</label>
             <input
@@ -175,7 +266,9 @@
       </section>
     </main>
 
-    <footer class="border-t border-slate-200 py-8 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+    <footer
+      class="border-t border-slate-200 py-8 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400"
+    >
       <p>Projekt przykładowy do kursu Tailwind CSS v4</p>
     </footer>
 

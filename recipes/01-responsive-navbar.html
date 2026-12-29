@@ -6,81 +6,69 @@
     <title>Wzorzec 1 - Tailwind CSS v4</title>
     <link rel="stylesheet" href="../src/app.css" />
   </head>
-  <body class="bg-paper p-6 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+  <body
+    class="bg-paper p-6 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100"
+  >
     <header
-      class="sticky top-0 z-30 border-b border-slate-200
-             bg-white/90 backdrop-blur-md"
+      class="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur-md"
     >
       <div
-        class="mx-auto flex max-w-6xl items-center justify-between
-               gap-4 px-4 py-3.5 sm:px-6"
+        class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6"
       >
-        <a
-          href="/"
-          class="flex items-center gap-2 font-bold text-slate-900"
-        >
+        <a href="/" class="flex items-center gap-2 font-bold text-slate-900">
           <span class="size-2.5 rounded-full bg-blue-600"></span>
-          <span>DevNotes</span>
+          <span>Czytelnia Dev</span>
         </a>
-    
+
         <nav
-          class="hidden items-center gap-6 text-sm font-medium
-                 text-slate-600 md:flex"
+          class="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex"
         >
-          <a href="/guides" class="hover:text-slate-900">Guides</a>
-          <a href="/pricing" class="hover:text-slate-900">Pricing</a>
+          <a href="/guides" class="hover:text-slate-900">Poradniki</a>
+          <a href="/pricing" class="hover:text-slate-900">Cennik</a>
           <a href="/blog" class="hover:text-slate-900">Blog</a>
         </nav>
-    
+
         <div class="hidden items-center gap-3 md:flex">
           <a
             href="/login"
-            class="text-sm font-medium text-slate-600
-                   hover:text-slate-900"
+            class="text-sm font-medium text-slate-600 hover:text-slate-900"
           >
-            Log in
+            Zaloguj się
           </a>
           <a
             href="/signup"
-            class="rounded-lg bg-blue-600 px-3.5 py-2 text-sm
-                   font-medium text-white hover:bg-blue-700"
+            class="rounded-lg bg-blue-600 px-3.5 py-2 text-sm font-medium text-white hover:bg-blue-700"
           >
-            Start free
+            Zacznij za darmo
           </a>
         </div>
-    
+
         <details class="relative md:hidden">
           <summary
-            class="cursor-pointer list-none rounded-lg border
-                   border-slate-300 px-3 py-1.5 text-sm font-medium
-                   text-slate-700"
+            class="cursor-pointer list-none rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 [&::-webkit-details-marker]:hidden"
           >
             Menu
           </summary>
           <div
-            class="absolute right-0 mt-2 w-48 rounded-xl border
-                   border-slate-200 bg-white p-2 shadow-lg"
+            class="absolute right-0 mt-2 w-48 rounded-xl border border-slate-200 bg-white p-2 shadow-lg"
           >
             <a
               href="/guides"
-              class="block rounded-lg px-3 py-2 text-sm
-                     text-slate-700 hover:bg-slate-100"
+              class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100"
             >
-              Guides
+              Poradniki
             </a>
             <a
               href="/pricing"
-              class="block rounded-lg px-3 py-2 text-sm
-                     text-slate-700 hover:bg-slate-100"
+              class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100"
             >
-              Pricing
+              Cennik
             </a>
             <a
               href="/signup"
-              class="mt-1 block rounded-lg bg-blue-600 px-3 py-2
-                     text-center text-sm font-medium text-white"
+              class="mt-1 block rounded-lg bg-blue-600 px-3 py-2 text-center text-sm font-medium text-white"
             >
-              Start free
+              Zacznij za darmo
             </a>
           </div>
         </details>

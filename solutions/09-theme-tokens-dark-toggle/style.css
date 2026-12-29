@@ -1,6 +1,7 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
   --color-brand: #2563eb;
+  --color-paper: #faf9f6;
   --color-surface: #ffffff;
 }

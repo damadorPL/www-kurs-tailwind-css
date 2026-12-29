@@ -6,10 +6,20 @@ import { execFileSync } from 'node:child_process';
 import { parseHTML } from 'linkedom';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const CLI_BIN = path.join(ROOT, 'node_modules', '@tailwindcss', 'cli', 'dist', 'index.mjs');
+const CLI_BIN = path.join(
+  ROOT,
+  'node_modules',
+  '@tailwindcss',
+  'cli',
+  'dist',
+  'index.mjs',
+);
 
 test('complete chapter 17 landing page has valid HTML semantics', () => {
-  const html = fs.readFileSync(path.join(ROOT, 'project', 'index.html'), 'utf8');
+  const html = fs.readFileSync(
+    path.join(ROOT, 'project', 'index.html'),
+    'utf8',
+  );
   const { document } = parseHTML(html);
   assert.equal(document.documentElement.getAttribute('lang'), 'pl');
   assert.ok(document.querySelector('header'));
@@ -17,21 +27,34 @@ test('complete chapter 17 landing page has valid HTML semantics', () => {
   assert.ok(document.querySelector('footer'));
   assert.equal(document.querySelectorAll('h1').length, 1);
   assert.ok(document.querySelector('label[for="newsletter-email"]'));
-  assert.ok(document.querySelector('input#newsletter-email[type="email"][required]'));
+  assert.ok(
+    document.querySelector('input#newsletter-email[type="email"][required]'),
+  );
 });
 
 test('all solution HTML files exist and compile with Tailwind CSS v4 CLI', () => {
   const solDir = path.join(ROOT, 'solutions');
   if (!fs.existsSync(solDir)) return;
-  const entries = fs.readdirSync(solDir).filter((d) => fs.statSync(path.join(solDir, d)).isDirectory()).sort();
-  assert.equal(entries.length, 10, `Expected 10 solution folders, found ${entries.length}`);
+  const entries = fs
+    .readdirSync(solDir)
+    .filter((d) => fs.statSync(path.join(solDir, d)).isDirectory())
+    .sort();
+  assert.equal(
+    entries.length,
+    10,
+    `Expected 10 solution folders, found ${entries.length}`,
+  );
 
   const outCss = path.join(ROOT, 'dist', 'solutions-test.css');
   fs.mkdirSync(path.dirname(outCss), { recursive: true });
-  execFileSync(process.execPath, [CLI_BIN, '-i', 'src/app.css', '-o', outCss, '--minify'], {
-    cwd: ROOT,
-    stdio: 'pipe',
-  });
+  execFileSync(
+    process.execPath,
+    [CLI_BIN, '-i', 'src/app.css', '-o', outCss, '--minify'],
+    {
+      cwd: ROOT,
+      stdio: 'pipe',
+    },
+  );
   const css = fs.readFileSync(outCss, 'utf8');
   assert.ok(css.length > 500, 'Expected non-empty compiled CSS');
 
@@ -39,15 +62,25 @@ test('all solution HTML files exist and compile with Tailwind CSS v4 CLI', () =>
     const file = path.join(solDir, entry, 'index.html');
     assert.ok(fs.existsSync(file), `Missing ${file}`);
     const content = fs.readFileSync(file, 'utf8');
-    assert.ok(!/flavio/i.test(content), `Unexpected author reference in ${entry}`);
+    assert.ok(
+      !/flavio/i.test(content),
+      `Unexpected author reference in ${entry}`,
+    );
   }
 });
 
 test('all 8 UI recipe HTML files exist and contain zero author leftovers', () => {
   const recDir = path.join(ROOT, 'recipes');
   if (!fs.existsSync(recDir)) return;
-  const files = fs.readdirSync(recDir).filter((f) => f.endsWith('.html')).sort();
-  assert.equal(files.length, 8, `Expected 8 recipe files, found ${files.length}`);
+  const files = fs
+    .readdirSync(recDir)
+    .filter((f) => f.endsWith('.html'))
+    .sort();
+  assert.equal(
+    files.length,
+    8,
+    `Expected 8 recipe files, found ${files.length}`,
+  );
   for (const f of files) {
     const content = fs.readFileSync(path.join(recDir, f), 'utf8');
     assert.ok(content.trim().length > 100, `Empty recipe ${f}`);
