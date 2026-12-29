@@ -44,13 +44,14 @@
             type="button"
             id="theme-toggle"
             aria-label="Przełącz motyw"
+            aria-pressed="false"
             class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
           >
             Motyw
           </button>
           <a
             href="#pricing"
-            class="rounded-lg bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+            class="rounded-lg bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200 dark:focus-visible:outline-white"
           >
             Uzyskaj dostęp
           </a>
@@ -104,7 +105,8 @@
             <article
               class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900"
             >
-              <span class="font-mono text-xs font-semibold text-brand uppercase"
+              <span
+                class="font-mono text-xs font-semibold text-brand uppercase dark:text-blue-400"
                 >01 / Formaty</span
               >
               <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
@@ -121,7 +123,8 @@
             <article
               class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900"
             >
-              <span class="font-mono text-xs font-semibold text-brand uppercase"
+              <span
+                class="font-mono text-xs font-semibold text-brand uppercase dark:text-blue-400"
                 >02 / Zweryfikowane</span
               >
               <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
@@ -138,14 +141,15 @@
             <article
               class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs @sm:p-7 dark:border-slate-800 dark:bg-slate-900"
             >
-              <span class="font-mono text-xs font-semibold text-brand uppercase"
+              <span
+                class="font-mono text-xs font-semibold text-brand uppercase dark:text-blue-400"
                 >03 / Od podstaw</span
               >
               <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
                 Jedno pojęcie naraz
               </h2>
               <p class="text-sm/relaxed text-slate-600 dark:text-slate-300">
-                Rozdziały idą w logicznej kolejności, więc nowe pojęcia
+                Rozdziały układają się w logiczną kolejność, więc nowe pojęcia
                 pojawiają się dopiero wtedy, gdy masz już fundamenty.
               </p>
             </article>
@@ -204,7 +208,7 @@
                 Warsztaty Pro
               </h3>
               <span
-                class="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-brand dark:bg-blue-950"
+                class="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-brand dark:bg-blue-950 dark:text-blue-300"
               >
                 Popularne
               </span>
@@ -273,9 +277,12 @@
     </footer>
 
     <script>
-      document.getElementById('theme-toggle')?.addEventListener('click', () => {
-        document.documentElement.classList.toggle('dark');
-      });
+      document
+        .getElementById('theme-toggle')
+        ?.addEventListener('click', (event) => {
+          const isDark = document.documentElement.classList.toggle('dark');
+          event.currentTarget.setAttribute('aria-pressed', String(isDark));
+        });
     </script>
   </body>
 </html>

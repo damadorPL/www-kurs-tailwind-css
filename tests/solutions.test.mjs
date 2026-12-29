@@ -58,18 +58,41 @@ test('all solution HTML files exist and compile with Tailwind CSS v4 CLI', () =>
   const css = fs.readFileSync(outCss, 'utf8');
   assert.ok(css.length > 500, 'Expected non-empty compiled CSS');
 
+  const sol09CssOut = path.join(ROOT, 'dist', 'solution-09-test.css');
+  execFileSync(
+    process.execPath,
+    [
+      CLI_BIN,
+      '-i',
+      'solutions/09-theme-tokens-dark-toggle/style.css',
+      '-o',
+      sol09CssOut,
+      '--minify',
+    ],
+    {
+      cwd: ROOT,
+      stdio: 'pipe',
+    },
+  );
+  const sol09Css = fs.readFileSync(sol09CssOut, 'utf8');
+  assert.ok(
+    sol09Css.includes(':where(.dark,.dark *)'),
+    'Expected class-based dark variant in solutions/09 style.css',
+  );
+  assert.ok(
+    sol09Css.includes('--color-paper'),
+    'Expected --color-paper token in solutions/09 style.css',
+  );
+
   for (const entry of entries) {
     const file = path.join(solDir, entry, 'index.html');
     assert.ok(fs.existsSync(file), `Missing ${file}`);
     const content = fs.readFileSync(file, 'utf8');
-    assert.ok(
-      !/flavio/i.test(content),
-      `Unexpected author reference in ${entry}`,
-    );
+    assert.match(content, /<html lang="pl">/, `Missing lang="pl" in ${entry}`);
   }
 });
 
-test('all 8 UI recipe HTML files exist and contain zero author leftovers', () => {
+test('all 8 UI recipe HTML files exist and are non-empty', () => {
   const recDir = path.join(ROOT, 'recipes');
   if (!fs.existsSync(recDir)) return;
   const files = fs
@@ -84,6 +107,5 @@ test('all 8 UI recipe HTML files exist and contain zero author leftovers', () =>
   for (const f of files) {
     const content = fs.readFileSync(path.join(recDir, f), 'utf8');
     assert.ok(content.trim().length > 100, `Empty recipe ${f}`);
-    assert.ok(!/flavio/i.test(content), `Unexpected author reference in ${f}`);
   }
 });

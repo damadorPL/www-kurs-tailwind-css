@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 
-test('all 10 starter exercise folders exist', () => {
+test('all 10 starter exercise templates are intact', () => {
   const exDir = path.join(ROOT, 'exercises');
   assert.ok(fs.existsSync(exDir), 'Missing exercises/ directory');
   const entries = fs

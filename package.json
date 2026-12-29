@@ -15,7 +15,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check \"**/*.{html,css,js,mjs}\"",
     "test": "node --test tests/build.test.mjs tests/solutions.test.mjs",
-    "test:exercises": "node --test tests/exercises.test.mjs",
+    "test:starters": "node --test tests/exercises.test.mjs",
     "check": "npm run build && npm run build:cli && npm test"
   },
   "devDependencies": {

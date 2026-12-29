@@ -18,9 +18,13 @@
         type="email"
         required
         placeholder="anna@example.com"
+        aria-describedby="sub-email-error"
         class="peer mt-1.5 block w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 user-invalid:border-red-500 focus:border-blue-600 focus:outline-hidden"
       />
-      <p class="mt-1.5 hidden text-xs text-red-600 peer-user-invalid:block">
+      <p
+        id="sub-email-error"
+        class="mt-1.5 hidden text-xs text-red-600 peer-user-invalid:block"
+      >
         To nie wygląda na poprawny adres e-mail.
       </p>
     </div>

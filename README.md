@@ -39,6 +39,8 @@ npm run check     # pełna weryfikacja: build + build:cli + testy node:test
 
 ## Powiązane strony kursu
 
+> **Uwaga o testach:** `npm run test:starters` sprawdza integralność plików startowych w `exercises/` (przed ich uzupełnieniem), a nie gotowe rozwiązania użytkownika.
+
 - [Strona główna kursu Tailwind CSS](https://radzikow.ski/kursy/tailwind-css/)
 - [Glosariusz pojęć Tailwind CSS](https://radzikow.ski/kursy/tailwind-css/glosariusz)
 - [Projekt strony produktowej (rozdział 17)](https://radzikow.ski/kursy/tailwind-css/kompletny-projekt-responsywna-strona-produktowa-i-cennik)
